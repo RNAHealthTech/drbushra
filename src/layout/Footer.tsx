@@ -57,8 +57,8 @@ const Footer: React.FC = () => {
 
               <motion.div className="space-y-4">
                 <h3 className="font-fraunces text-accent text-xl mb-4">Clinic Hours & Fees</h3>
-                <p className="font-work-sans-slab text-sm">Mon - Fri: 6:00 PM – 9:00 PM</p>
-                <p className="font-work-sans-slab text-sm">Sat - Sun: 11:00 AM – 6:00 PM</p>
+                <p className="font-work-sans-slab text-sm">Weekdays: 5:00 PM – 8:00 PM</p>
+                <p className="font-work-sans-slab text-sm">Sunday: 11:00 AM – 6:00 PM</p>
                 <p className="font-work-sans-slab text-sm mt-2 font-bold">Consultation Charges: ₹1500</p>
               </motion.div>
 
