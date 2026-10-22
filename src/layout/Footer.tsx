@@ -68,7 +68,7 @@ const Footer: React.FC = () => {
                   <li><Link onClick={(e) => {
                     e.preventDefault();
                     openModal();
-                  }} to="#" className="font-work-sans-slab text-md text-peachy hover:text-accent transition-colors">Book Appointment</Link></li>
+                  }} to="#" className="font-work-sans-slab text-md text-peachy hover:text-accent transition-colors">Request Consultation</Link></li>
                   <li><Link to="/about" className="font-work-sans-slab text-sm hover:text-accent transition-colors">Who I am</Link></li>
                   <li><Link to="/services" className="font-work-sans-slab text-sm hover:text-accent transition-colors">What We Treat</Link></li>
                   <li><Link to="/contact" className="font-work-sans-slab text-sm hover:text-accent transition-colors">Contact</Link></li>

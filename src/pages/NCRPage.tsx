@@ -5,10 +5,10 @@ const BestMentalHealthDoctorDelhiNCR: React.FC = () => {
   return (
     <div className="bg-white text-pink-700 min-h-screen p-8">
       <SEOHelmet/>
-      <h1 className="text-4xl font-bold mb-6">Dr. Bushra Zahoor - Best Mental Health Doctor in Delhi NCR</h1>
+      <h1 className="text-4xl font-bold mb-6">Dr. Bushra Zahoor - Psychiatrist & Mental Health Doctor in Delhi NCR</h1>
       <section className="mb-8">
         <h2 className="text-2xl font-semibold mb-4">Comprehensive Mental Health Care Across Delhi NCR</h2>
-        <p className="mb-4">Dr. Bushra Zahoor, a gold medalist MBBS, is recognized as one of the best mental health doctors in Delhi NCR. Her expertise at Asiaz Hospital covers a wide range of psychiatric conditions, providing hope and healing to patients across the region, including South Delhi, North Delhi, West Delhi, Gurgaon, Noida, and Faridabad.</p>
+        <p className="mb-4">Dr. Bushra Zahoor, MBBS (Gold Medalist), MD, DNB (Psychiatry), provides comprehensive psychiatric care across Delhi NCR. Her practice at Asiaz Hospital covers a wide range of psychiatric conditions for individuals across the region, including South Delhi, North Delhi, West Delhi, Gurgaon, Noida, and Faridabad.</p>
       </section>
       <section className="mb-8">
         <h3 className="text-xl font-semibold mb-4">Specialized Services:</h3>
@@ -45,7 +45,7 @@ const BestMentalHealthDoctorDelhiNCR: React.FC = () => {
         <p>Phone: +91-9310330922</p>
         <p>Email: bushra.zhro7@gmail.com</p>
         <p>Main Clinic: Plot No. 140, Sector 15 Part 2, Near Mother Dairy, Gurugram, Haryana - 122001</p>
-        <p className="mt-4">Take the first step towards better mental health. Consult with Dr. Bushra Zahoor, the best mental health doctor in Delhi NCR!</p>
+        <p className="mt-4">Take the first step towards mental wellness. Consult with Dr. Bushra Zahoor, Psychiatrist & Mental Health Doctor in Delhi NCR.</p>
       </section>
     </div>
   );

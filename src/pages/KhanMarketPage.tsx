@@ -5,10 +5,10 @@ const BestPsychiatristKhanMarket: React.FC = () => {
   return (
     <div className="bg-white text-pink-700 min-h-screen p-8">
       <SEOHelmet />
-      <h1 className="text-4xl font-bold mb-6">Dr. Bushra Zahoor - Best Psychiatrist in Khan Market, Delhi</h1>
+      <h1 className="text-4xl font-bold mb-6">Dr. Bushra Zahoor - Psychiatrist Serving Khan Market, Delhi</h1>
       <section className="mb-8">
-        <h2 className="text-2xl font-semibold mb-4">Exceptional Psychiatric Care Near Khan Market</h2>
-        <p className="mb-4">Dr. Bushra Zahoor, a gold medalist MBBS and renowned psychiatrist, offers her expertise near Khan Market at Asiaz Hospital. Her approach combines medical excellence with a deep understanding of the unique stressors faced by urban professionals and residents in this bustling area of Delhi.</p>
+        <h2 className="text-2xl font-semibold mb-4">Comprehensive Psychiatric Care Near Khan Market</h2>
+        <p className="mb-4">Dr. Bushra Zahoor, MBBS (Gold Medalist), MD, DNB (Psychiatry), offers psychiatric consultations near Khan Market at Asiaz Hospital. Her clinical practice addresses the mental health needs and stressors faced by urban professionals and residents in Delhi.</p>
       </section>
       <section className="mb-8">
         <h3 className="text-xl font-semibold mb-4">Comprehensive Psychiatric Services:</h3>
@@ -48,7 +48,7 @@ const BestPsychiatristKhanMarket: React.FC = () => {
         <p>Email: bushra.zhro7@gmail.com</p>
         <p>Address: Plot No. 140, Sector 15 Part 2, Near Mother Dairy, Gurugram, Haryana - 122001</p>
         <p>(Conveniently located near Khan Market)</p>
-        <p className="mt-4">Experience top-tier psychiatric care near Khan Market. Schedule your consultation with Dr. Bushra Zahoor today and take the first step towards better mental health!</p>
+        <p className="mt-4">Consultations are available near Khan Market. Schedule a consultation with Dr. Bushra Zahoor to discuss your mental health and treatment options.</p>
       </section>
     </div>
   );

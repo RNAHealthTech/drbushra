@@ -52,6 +52,9 @@ const About: React.FC = () => {
                                         <p className="mt-2 text-lg text-[#8B6E4E] font-work-sans-slab">
                                             Gold Medalist MBBS, Assistant Professor of Psychiatry
                                         </p>
+                                        <p className="mt-2 text-sm text-[#8B6E4E]/80 font-work-sans-slab">
+                                            Medical Council Registration: Pending clinic confirmation
+                                        </p>
                                     </div>
 
                                     {/* Image Grid for Mobile */}

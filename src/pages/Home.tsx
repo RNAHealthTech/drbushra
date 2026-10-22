@@ -208,7 +208,7 @@ const Home: React.FC = () => {
                     whileTap={{ scale: 0.95 }}
                     onClick={openModal2}
                   >
-                    Online Appointment
+                    Online Consultation
                   </motion.button>
                 </motion.div>
 
@@ -222,14 +222,8 @@ const Home: React.FC = () => {
                   transition={{ duration: 0.5, delay: 0.4 }}
                 >
                   <div className="flex items-center">
-                    {[1, 2, 3, 4, 5].map((star) => (
-                      <svg key={star} className="w-6 h-6 text-yellow-300" fill="currentColor" viewBox="0 0 20 20">
-                        <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
-                      </svg>
-                    ))}
-                    {/* Updated trust indicator to be more inclusive */}
-                    <span className="ml-2 text-lg font-semibold text-pink-800">
-                      Trusted by 1000+ clients
+                    <span className="text-lg font-semibold text-pink-800">
+                      Evidence-Based Clinical Mental Health Care
                     </span>
                   </div>
                 </motion.div>
@@ -425,7 +419,7 @@ const Home: React.FC = () => {
                 variants={itemVariants}
               >
                 <br />
-                Get the best guidance from Gold Medalist Dr. Zahoor. Get rid of the challenges you're facing—be it mental, physical, or emotional pain.
+                Receive comprehensive psychiatric guidance from Gold Medalist Dr. Zahoor to help you address mental and emotional health challenges.
               </motion.span>
             </motion.h2>
           </InViewWrapper>
@@ -462,7 +456,7 @@ const Home: React.FC = () => {
 
         <MediaGallerySection />
 
-        {/* patients testimonials */}
+        {/* Mental Health Insights */}
 
         <Testimonials />
         <motion.section
@@ -558,7 +552,7 @@ const Home: React.FC = () => {
                 whileTap={{ scale: 0.95 }}
               >
                 <img src="/images/avatar.jpg" alt="Avatar" className="w-8 h-8 rounded-full mr-2" />
-                Book a Consultation Session
+                Schedule a Consultation
               </motion.button>
               <AppointmentModal isOpen={isModalOpen} onClose={closeModal} />
             </motion.div>

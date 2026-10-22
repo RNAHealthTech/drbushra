@@ -175,7 +175,7 @@ const Contact: React.FC = () => {
                   ) : (
                     <motion.div>
                       <InViewWrapper>
-                        <h3 className="text-3xl font-bold mb-8 text-center lg:text-left mt-8 lg:mt-0">Schedule Your Appointment</h3>
+                        <h3 className="text-3xl font-bold mb-8 text-center lg:text-left mt-8 lg:mt-0">Schedule a Consultation</h3>
 
                         <form onSubmit={handleSubmit} className="space-y-6">
                           <motion.div className="mb-8">
@@ -264,7 +264,7 @@ const Contact: React.FC = () => {
                             type="submit"
                             className="w-full bg-buttonish text-black font-semibold py-3 px-6 rounded-md hover:text-zinc-900 hover:bg-peacher transition duration-300 ease-in-out transform hover:scale-105"
                           >
-                            Schedule Appointment
+                            Submit Consultation Request
                           </button>
                         </form>
                       </InViewWrapper>

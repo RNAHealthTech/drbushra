@@ -121,13 +121,13 @@ const Services: React.FC = () => {
                                 <span className="text-yellow-300 font-bold">Mental Well-being</span>
                             </h1>
                             <p className="font-work-sans text-sm sm:text-base md:text-lg text-white mb-4 sm:mb-5 md:mb-6 max-w-xl">
-                                Break the stigma, embrace your journey—book your therapy session today.
+                                Comprehensive evaluations and evidence-based mental health support.
                             </p>
                             <button
                                 onClick={openModal}
                                 className="bg-white text-zinc-900 font-semibold px-4 py-2 sm:px-5 sm:py-2.5 md:px-6 md:py-3 rounded-full flex items-center text-sm sm:text-base transition-colors hover:bg-foreground hover:text-white">
                                 <img src="/images/avatar.jpg" alt="Avatar" className="w-8 h-8 rounded-full mr-2" />
-                                Choose Your Session Now!
+                                Schedule a Consultation
                             </button>
                             <AppointmentModal isOpen={isModalOpen} onClose={closeModal} />
                         </div>

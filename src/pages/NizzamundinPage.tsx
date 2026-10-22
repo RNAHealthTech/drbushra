@@ -7,10 +7,10 @@ const BestPsychiatristNizzamundin: React.FC = () => {
       <SEOHelmet
        
       />
-      <h1 className="text-4xl font-bold mb-6">Dr. Bushra Zahoor - Top Psychiatrist in Nizamuddin, Delhi</h1>
+      <h1 className="text-4xl font-bold mb-6">Dr. Bushra Zahoor - Psychiatrist Serving Nizamuddin, Delhi</h1>
       <section className="mb-8">
-        <h2 className="text-2xl font-semibold mb-4">Expert Mental Health Care in Nizamuddin</h2>
-        <p className="mb-4">Dr. Bushra Zahoor, a gold medalist MBBS and leading psychiatrist in Nizamuddin, offers specialized care for a wide range of mental health conditions at Asiaz Hospital. With her expertise and compassionate approach, she has become the go-to mental health expert in Nizamuddin and surrounding areas of Delhi.</p>
+        <h2 className="text-2xl font-semibold mb-4">Comprehensive Mental Health Care in Nizamuddin</h2>
+        <p className="mb-4">Dr. Bushra Zahoor, MBBS (Gold Medalist), MD, DNB (Psychiatry), offers clinical care for a wide range of mental health conditions at Asiaz Hospital, serving patients in Nizamuddin and surrounding areas of Delhi.</p>
       </section>
       <section className="mb-8">
         <h3 className="text-xl font-semibold mb-4">Comprehensive Psychiatric Services:</h3>
@@ -42,7 +42,7 @@ const BestPsychiatristNizzamundin: React.FC = () => {
         <p>Phone: +91-9310330922</p>
         <p>Email: bushra.zhro7@gmail.com</p>
         <p>Address: Plot No. 140, Sector 15 Part 2, Near Mother Dairy, Gurugram, Haryana - 122001</p>
-        <p className="mt-4">Book your consultation today with Dr. Bushra Zahoor, the top psychiatrist in Nizamuddin, and take the first step towards better mental health!</p>
+        <p className="mt-4">Schedule a consultation with Dr. Bushra Zahoor, Psychiatrist serving Nizamuddin, to discuss your mental health and treatment options.</p>
       </section>
     </div>
   );

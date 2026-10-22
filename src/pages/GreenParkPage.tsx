@@ -5,10 +5,10 @@ const TopPsychiatristGreenPark: React.FC = () => {
   return (
     <div className="bg-white text-pink-700 min-h-screen p-8">
       <SEOHelmet />
-      <h1 className="text-4xl font-bold mb-6">Dr. Bushra Zahoor - Leading Psychiatrist & Psychologist in Green Park, Delhi</h1>
+      <h1 className="text-4xl font-bold mb-6">Dr. Bushra Zahoor - Psychiatrist Serving Green Park, Delhi</h1>
       <section className="mb-8">
-        <h2 className="text-2xl font-semibold mb-4">Expert Psychiatric Care in Green Park</h2>
-        <p className="mb-4">Dr. Bushra Zahoor, a gold medalist MBBS and renowned psychiatrist, offers exceptional mental health services at Asiaz Hospital in Green Park. With her extensive experience and empathetic approach, she has become the most sought-after mental health professional in South Delhi.</p>
+        <h2 className="text-2xl font-semibold mb-4">Comprehensive Psychiatric Care for Green Park</h2>
+        <p className="mb-4">Dr. Bushra Zahoor, MBBS (Gold Medalist), MD, DNB (Psychiatry), provides clinical psychiatric services for patients from Green Park and South Delhi at Asiaz Hospital, offering evaluation and care for psychiatric conditions.</p>
       </section>
       <section className="mb-8">
         <h3 className="text-xl font-semibold mb-4">Comprehensive Psychiatric Services:</h3>
@@ -38,8 +38,8 @@ const TopPsychiatristGreenPark: React.FC = () => {
       </section>
       <section>
         <h3 className="text-xl font-semibold mb-4">Why Choose Dr. Bushra in Green Park?</h3>
-        <p>Located conveniently in Nizamuddin West, Dr. Bushra offers a safe and comfortable environment for your mental health care. Her integrative approach ensures that you receive the most effective treatment tailored to your unique needs, whether you're dealing with depression, anxiety, relationship issues, or other mental health concerns.</p>
-        <p className="mt-4">Experience world-class psychiatric care in South Delhi. Schedule your appointment with Dr. Bushra Zahoor at Asiaz Hospital today!</p>
+        <p>Dr. Bushra Zahoor offers a professional and confidential setting for clinical mental health care at Asiaz Hospital. Her clinical approach provides evidence-based care tailored to individual diagnostic and care requirements for conditions such as depression, anxiety, relationship issues, and other mental health concerns.</p>
+        <p className="mt-4">Consultations are available for residents of South Delhi. Schedule a consultation with Dr. Bushra Zahoor at Asiaz Hospital.</p>
       </section>
     </div>
   );

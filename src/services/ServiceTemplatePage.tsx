@@ -116,7 +116,7 @@ const ServiceTemplatePage: React.FC = () => {
             }}
             className="bg-buttonish text-zinc-800 font-semibold px-4 py-2 sm:px-6 sm:py-3 rounded-lg text-sm sm:text-base transition-colors hover:bg-opacity-90 inline-block"
           >
-            Schedule Your Therapy Session
+            Schedule a Consultation
           </Link>
           <AppointmentModal isOpen={isModalOpen} onClose={closeModal} />
 

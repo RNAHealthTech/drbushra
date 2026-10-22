@@ -5,10 +5,10 @@ const LeadingPsychiatristLajpatNagar: React.FC = () => {
   return (
     <div className="bg-white text-pink-700 min-h-screen p-8">
       <SEOHelmet />
-      <h1 className="text-4xl font-bold mb-6">Dr. Bushra Zahoor - Leading Psychiatrist in Lajpat Nagar, Delhi</h1>
+      <h1 className="text-4xl font-bold mb-6">Dr. Bushra Zahoor - Psychiatrist Serving Lajpat Nagar, Delhi</h1>
       <section className="mb-8">
-        <h2 className="text-2xl font-semibold mb-4">Advanced Psychiatric Solutions for Lajpat Nagar</h2>
-        <p className="mb-4">Dr. Bushra Zahoor, a gold medalist MBBS and renowned psychiatrist, extends her expertise to Lajpat Nagar through Asiaz Hospital. Known for her compassionate care and innovative approaches, she is the go-to psychiatrist for residents of Lajpat Nagar and surrounding areas in South Delhi.</p>
+        <h2 className="text-2xl font-semibold mb-4">Psychiatric Services for Lajpat Nagar</h2>
+        <p className="mb-4">Dr. Bushra Zahoor, MBBS (Gold Medalist), MD, DNB (Psychiatry), provides clinical psychiatric consultations for residents of Lajpat Nagar and surrounding areas in South Delhi through Asiaz Hospital.</p>
       </section>
       <section className="mb-8">
         <h3 className="text-xl font-semibold mb-4">Comprehensive Psychiatric Services:</h3>
@@ -48,7 +48,7 @@ const LeadingPsychiatristLajpatNagar: React.FC = () => {
         <p>Email: bushra.zhro7@gmail.com</p>
         <p>Address: Plot No. 140, Sector 15 Part 2, Near Mother Dairy, Gurugram, Haryana - 122001</p>
         <p>(Easily accessible from Lajpat Nagar)</p>
-        <p className="mt-4">Take the first step towards improved mental health. Consult with Dr. Bushra Zahoor, the leading psychiatrist serving Lajpat Nagar and nearby areas in Delhi NCR!</p>
+        <p className="mt-4">Take the first step towards mental wellness. Consult with Dr. Bushra Zahoor, Psychiatrist serving Lajpat Nagar and nearby areas in Delhi NCR.</p>
       </section>
     </div>
   );
