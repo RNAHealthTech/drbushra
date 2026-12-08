@@ -25,7 +25,7 @@
     "react-icons": "^5.2.1",
     "react-intersection-observer": "^9.13.0",
     "react-leaflet": "^4.2.1",
-    "react-router-dom": "^6.26.0",
+    "react-router-dom": "^7.18.7",
     "react-scripts": "5.0.1",
     "react-scroll-parallax": "^3.4.5",
     "sitemap": "^8.0.0",
@@ -60,7 +60,20 @@
     "@babel/plugin-proposal-private-property-in-object": "^7.21.11",
     "@types/google.maps": "^3.55.12",
     "autoprefixer": "^10.4.20",
-    "postcss": "^8.4.41",
+    "postcss": "^8.5.34",
     "tailwindcss": "^3.4.8"
+  },
+  "overrides": {
+    "websocket-driver": "^0.8.3",
+    "underscore": "^1.13.8",
+    "serialize-javascript": "^7.1.5",
+    "resolve-url-loader": "^5.0.0",
+    "@svgr/webpack": "^8.1.0",
+    "uuid": "^11.1.1",
+    "@tootallnate/once": "^2.0.1",
+    "webpack-dev-middleware": "^7.4.6",
+    "sucrase": {
+      "glob": "^15.0.2"
+    }
   }
 }
